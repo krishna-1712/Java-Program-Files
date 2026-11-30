@@ -1,0 +1,173 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="a2d203a5-3f08-4e27-b751-25651d8ce202" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/../.idea/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../.idea/misc.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../.idea/modules.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../.idea/vcs.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Array_Program/Array.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Array_Program/Average.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Array_Program/Even.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Array_Program/Finddup.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Array_Program/Findlargest.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Array_Program/Printall.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Array_Program/Sum.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Dsa_Problem/Hangstang.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Dsa_Problem/Palindrome.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Dsa_Problem/Palindrome.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Dsa_Problem/Prime_Number.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Dsa_Problem/Prime_Number.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Dsa_Problem/StrongNumber.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Dsa_Problem/TwoSum.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Forloop/Center.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Forloop/Dupilicate.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Forloop/Factorial.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Forloop/Find.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Forloop/Main.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Forloop/Patern.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Forloop/Pattern1.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Forloop/Tables.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../IF_Else/Divisiblebyseven.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../IF_Else/Eligiblevote.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../IF_Else/Find_uppercase.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../IF_Else/Forloop.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../IF_Else/Grade.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../IF_Else/Largest_ThreeNumber.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../IF_Else/Leap.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../IF_Else/Positive_Negative.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../IF_Else/Zero.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../IF_Else/vowel_consonant.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Java-Task/Automatic_Teller_Machine.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Java-Task/Calculator.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Java-Task/Collection.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Java-Task/HashMap_exp.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Java-Task/HashMap_exp.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Method/Calculator.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Method/Calculator.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Method/Main.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Method/Method.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Method/Method_overloading.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Method/Oddeven.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Method/Recursion.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Method/School.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Oops Program/Employee.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Oops Program/Find_Animal.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Oops Program/Find_day.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Oops Program/Handilig_Task.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Oops Program/Super.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Oops Program/Task_Animal.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Oops Program/Task_Vehicle.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Oops Program/Task_this.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Operator/Cube.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Operator/Divisible.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Operator/Evenodd.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Operator/Largest.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Operator/RandomNumber.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Operator/RandomNumber.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Operator/Square.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Operator/Townumber.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../String_method/Addition.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../String_method/Contains.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../String_method/CulbProgram.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../String_method/Duplicate.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../String_method/Email.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../String_method/Extract.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../String_method/Find_last.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../String_method/Findarra.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../String_method/Findcha.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../String_method/Finduppercase.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../String_method/Index.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../String_method/Length.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../String_method/Lowercase.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../String_method/Onlyletter.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../String_method/Position.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../String_method/Replace.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../String_method/Startswith.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../String_method/StringMethod.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../String_method/Trim.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../String_method/how_many_characters.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Variable/Variables.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Whilloop/Dowhile.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Whilloop/While.java" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Class" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$/.." />
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 8,
+  &quot;fromUser&quot;: false
+}</component>
+  <component name="ProjectId" id="3Mixy6OWtpMaXDAYezmV0znJmNm" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "Application.JdbConnectivity.executor": "Run",
+    "Application.JdbcPS.executor": "Run",
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "codeWithMe.voiceChat.enabledByDefault": "false",
+    "git-widget-placeholder": "main",
+    "kotlin-language-version-configured": "true",
+    "last_opened_file_path": "K:/Program-Files/Java-File/JdbConnection/JdbcDemo",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.jshint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.jshint": "",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "onboarding.tips.debug.path": "K:/Program-Files/MySql-File/JdbcDemo/src/Main.java",
+    "project.structure.last.edited": "Libraries",
+    "project.structure.proportion": "0.15",
+    "project.structure.side.proportion": "0.2",
+    "python.packages.toolwindow.project.migrated.to.right.top.v2": "true",
+    "settings.editor.selected.configurable": "preferences.keymap"
+  }
+}]]></component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-30f59d01ecdd-a203e0a19954-intellij.indexing.shared.core-IU-262.10968.63" />
+        <option value="bundled-js-predefined-d6986cc7102b-4abd2a77f808-JavaScript-IU-262.10968.63" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="a2d203a5-3f08-4e27-b751-25651d8ce202" name="Changes" comment="" />
+      <created>1795847443359</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1795847443359</updated>
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="XSLT-Support.FileAssociations.UIState">
+    <expand />
+    <select />
+  </component>
+</project>
