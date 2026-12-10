@@ -1,0 +1,124 @@
+import java.util.Scanner;
+
+public class Main {
+
+    public static String greeting(String userName) {
+        return "Welcome" + " " + userName;
+    }
+
+    public static void main(String[] args) throws Exception {
+        AtmOperationInterface atmOperationInterface = new DbConnection();
+        Scanner scan = new Scanner(System.in);
+         //int AtmPin = 1234;
+        System.out.println("======================================================");
+        System.out.println("Welcome To Indian Bank");
+        System.out.println("======================================================");
+        System.out.print("Enter Your Name:");
+        String userName = scan.nextLine();
+       //String AtmPin = "select atmpin from user whare user_name = username";
+        //String message = greeting(userName);
+
+
+       // System.out.print("Enter Your Pin:");
+//        int UserPin = scan.nextInt();
+//
+//        if (AtmPin != UserPin) {
+//            System.out.println("Invalid Pin");
+//        } else {
+            System.out.println("Login Successful!");
+        System.out.println("======================================================");
+            System.out.println("Welcome to ATM Services");
+            int choice = 0;
+            while (choice != 5) {
+                System.out.println("======================================================");
+                System.out.println("1. Deposite.");
+                System.out.println("2. Withdraw.");
+                System.out.println("3. Balance Check.");
+                System.out.println("4.Create New Account");
+                System.out.println("5. Exit.");
+                System.out.println("======================================================");
+                System.out.print("Enter The Choice:");
+
+                choice = scan.nextInt();
+                switch (choice){
+
+
+                    case 1:
+                        System.out.println("======================================================");
+                        System.out.println("You can able only 50000 only at a time");
+                        System.out.println("======================================================");
+                        System.out.print("Enter the Amount:");
+                        double userDeposite = scan.nextInt();scan.nextLine();
+                        System.out.print("Enter the AmountNumber:");
+
+                        int accNo = scan.nextInt();
+                        if(userDeposite >=0 && userDeposite <= 50000) {
+                            atmOperationInterface.depositeAmount(userDeposite, accNo);
+                        }
+                    else {
+                            System.out.println("======================================================");
+                            System.out.println("Invalid Amount Place Enter Correct Amount");
+                            System.out.println("======================================================");
+                    }
+                        break;
+                    case 2:
+
+                        System.out.print("Enter Your Amount:");
+                        double withdrawalAmount = scan.nextInt();
+                        System.out.print("Enter Your AccNo:");
+                        int userAccNo = scan.nextInt();
+
+                        atmOperationInterface.withdrawAmount(withdrawalAmount,userAccNo);
+                        break;
+                    case 3:
+
+                        System.out.print("Enter Your AccNo: ");
+                        int accountNumber = scan.nextInt();
+                        System.out.print("Enter your Pin: ");
+                        int userPin = scan.nextInt();
+
+                        atmOperationInterface.viewBalance(accountNumber,userPin);
+
+                        break;
+
+case 4:
+    System.out.println("======================================================");
+    System.out.print("Enter Your userName: ");
+    String userEnterName = scan.next();
+    System.out.print("Enter Your accountNumber: ");
+    int userAccountNumber = scan.nextInt();
+    scan.nextLine();
+    System.out.print("Enter Your depositeAmount: ");
+    double depositeAmount = scan.nextDouble();
+    scan.nextLine();
+    System.out.print("Enert Your Location: ");
+    String userLocation = scan.nextLine();
+    System.out.print("To Create Your Pin: ");
+    int userEnterPin = scan.nextInt();
+    scan.nextLine();
+    atmOperationInterface.accountCreation(userEnterName,userAccountNumber,depositeAmount,userLocation,userEnterPin);
+
+break;
+
+
+    case 5:
+                        System.out.println("======================================================");
+                        System.out.println("Collect Your Atm Card");
+                        System.out.println("ThankYou" + " " + userName + " " + "Have a Nice Day!!");
+                        System.out.println("======================================================");
+                        break;
+                    default:
+                        System.out.println("======================================================");
+                        System.out.println("Invalid Choice Please Select 1-4.");
+                        System.out.println("======================================================");
+                }
+
+
+
+            }
+        }
+    }
+
+
+
+
