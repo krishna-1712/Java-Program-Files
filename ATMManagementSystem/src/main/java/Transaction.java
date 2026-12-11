@@ -3,8 +3,6 @@ import java.sql.*;
 
 public class Transaction implements AtmOperationInterface{
     ATM atm = new ATM();
-DbConnection dbConnection = new DbConnection();
-
 
     @Override
     public void depositeAmount(double amount ,int accNo) throws Exception {

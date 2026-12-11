@@ -1,8 +1,11 @@
+
 import java.sql.Connection;
-import java.sql.DriverManager;
+
 import java.sql.PreparedStatement;
 import java.sql.ResultSet;
 import java.util.Scanner;
+
+
 
 public class Main {
 
@@ -19,11 +22,7 @@ public class Main {
         System.out.print("Enter Your Pin: ");
         int userPin = scan.nextInt();
 
-        String url = "jdbc:mysql://localhost:3306/ATM";
-        String userName = "root";
-        String Password = "root";
-
-        Connection con = DriverManager.getConnection(url, userName, Password);
+        Connection con = DbConnection.getConnection();
 
         String query = "SELECT AccNo, Pin FROM UserDetails WHERE AccNo = ? AND Pin = ?";
 
