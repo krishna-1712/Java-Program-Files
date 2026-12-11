@@ -1,32 +1,47 @@
+import java.sql.Connection;
+import java.sql.DriverManager;
+import java.sql.PreparedStatement;
+import java.sql.ResultSet;
 import java.util.Scanner;
 
 public class Main {
 
-    public static String greeting(String userName) {
-        return "Welcome" + " " + userName;
-    }
 
     public static void main(String[] args) throws Exception {
-        AtmOperationInterface atmOperationInterface = new DbConnection();
+        AtmOperationInterface atmOperationInterface = new Transaction();
         Scanner scan = new Scanner(System.in);
-         //int AtmPin = 1234;
+        //int AtmPin = 1234;
         System.out.println("======================================================");
         System.out.println("Welcome To Indian Bank");
         System.out.println("======================================================");
-        System.out.print("Enter Your Name:");
-        String userName = scan.nextLine();
-       //String AtmPin = "select atmpin from user whare user_name = username";
-        //String message = greeting(userName);
+        System.out.print("Enter Your AccNumber:");
+        String AccNumber = scan.nextLine();
+        System.out.print("Enter Your Pin: ");
+        int userPin = scan.nextInt();
 
+        String url = "jdbc:mysql://localhost:3306/ATM";
+        String userName = "root";
+        String Password = "root";
 
-       // System.out.print("Enter Your Pin:");
-//        int UserPin = scan.nextInt();
-//
-//        if (AtmPin != UserPin) {
-//            System.out.println("Invalid Pin");
-//        } else {
+        Connection con = DriverManager.getConnection(url, userName, Password);
+
+        String query = "SELECT AccNo, Pin FROM UserDetails WHERE AccNo = ? AND Pin = ?";
+
+        PreparedStatement pst = con.prepareStatement(query);
+        pst.setInt(1, Integer.parseInt(AccNumber));
+        pst.setInt(2, userPin);
+        ResultSet result = pst.executeQuery();
+        if (result.next()) {
+            String userAccNo = result.getString("AccNo");
+
             System.out.println("Login Successful!");
-        System.out.println("======================================================");
+        } else {
+            System.out.println("Invalid Account Number OR Pin");
+
+            return;
+        }
+
+             System.out.println("======================================================");
             System.out.println("Welcome to ATM Services");
             int choice = 0;
             while (choice != 5) {
@@ -75,9 +90,9 @@ public class Main {
                         System.out.print("Enter Your AccNo: ");
                         int accountNumber = scan.nextInt();
                         System.out.print("Enter your Pin: ");
-                        int userPin = scan.nextInt();
+                        int UserPin = scan.nextInt();
 
-                        atmOperationInterface.viewBalance(accountNumber,userPin);
+                        atmOperationInterface.viewBalance(accountNumber,UserPin);
 
                         break;
 
@@ -104,12 +119,12 @@ break;
     case 5:
                         System.out.println("======================================================");
                         System.out.println("Collect Your Atm Card");
-                        System.out.println("ThankYou" + " " + userName + " " + "Have a Nice Day!!");
+                        System.out.println("ThankYou Have a Nice Day!!");
                         System.out.println("======================================================");
                         break;
                     default:
                         System.out.println("======================================================");
-                        System.out.println("Invalid Choice Please Select 1-4.");
+                        System.out.println("Invalid Choice Please Select 1-5.");
                         System.out.println("======================================================");
                 }
 
